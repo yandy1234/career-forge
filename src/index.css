@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 36 100% 94%; /* #FFF3E0 */
+    --foreground: 16 28% 19%; /* #3E2723 */
+    
+    --card: 36 100% 90%; /* #FFE0B2 */
+    --card-foreground: 16 28% 19%;
+
+    --popover: 36 100% 90%;
+    --popover-foreground: 16 28% 19%;
+
+    --primary: 29 53% 35%; /* #8B5A2B */
+    --primary-foreground: 36 100% 94%;
+
+    --secondary: 16 25% 38%; /* #5D4037 */
+    --secondary-foreground: 36 100% 94%;
+
+    --muted: 36 30% 70%;
+    --muted-foreground: 16 20% 40%;
+
+    --accent: 122 39% 49%; /* #4CAF50 */
+    --accent-foreground: 36 100% 94%;
+
+    --destructive: 0 65% 51%; /* #D32F2F */
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 16 25% 38%; /* #5D4037 */
+    --input: 36 100% 85%;
+    --ring: 29 53% 35%;
+
+    --radius: 4px;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-textMain font-terminal;
+    image-rendering: pixelated;
+    background-image: radial-gradient(#E8D5B5 20%, transparent 20%), radial-gradient(#E8D5B5 20%, transparent 20%);
+    background-size: 20px 20px;
+    background-position: 0 0, 10px 10px;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-pixel leading-relaxed;
+  }
+}
+
+@layer utilities {
+  .btn-pixel {
+    @apply bg-[#CD853F] text-white hover:bg-[#D2691E] shadow-wood hover:shadow-woodHover active:shadow-woodActive active:translate-y-[4px] font-pixel uppercase cursor-pointer select-none text-xs sm:text-sm px-4 py-2 rounded-sm;
+    transition: all 0.1s ease;
+  }
+  
+  .btn-pixel-accent {
+    @apply bg-[#4CAF50] text-white hover:bg-[#66BB6A] shadow-wood hover:shadow-woodHover active:shadow-woodActive active:translate-y-[4px] font-pixel uppercase cursor-pointer select-none text-xs sm:text-sm px-4 py-2 rounded-sm;
+    transition: all 0.1s ease;
+  }
+
+  .card-pixel {
+    @apply border-[4px] border-[#5D4037] bg-[#FFF8E7] p-4 shadow-card rounded-md;
+  }
+
+  .progress-bar-container {
+    @apply h-4 border-2 border-[#5D4037] bg-[#FFE0B2] overflow-hidden flex rounded-full;
+  }
+  
+  .progress-block {
+    @apply h-full bg-[#4CAF50] border-r border-[#5D4037]/20 flex-1;
+  }
+  
+  .text-glow {
+    text-shadow: 1px 1px 0 #5D4037, -1px -1px 0 #5D4037, 1px -1px 0 #5D4037, -1px 1px 0 #5D4037, 0 2px 0 rgba(0,0,0,0.2);
+  }
+  
+  .text-glow-accent {
+    text-shadow: 1px 1px 0 #2E7D32, -1px -1px 0 #2E7D32, 1px -1px 0 #2E7D32, -1px 1px 0 #2E7D32, 0 2px 0 rgba(0,0,0,0.2);
+  }
+}

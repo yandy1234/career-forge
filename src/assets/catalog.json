@@ -1,0 +1,704 @@
+{
+  "__file_desc": "游戏素材包索引：包含各素材包的关键信息，包括素材名称、视觉风格（如像素风、卡通风等）、适用游戏体裁（如动作、平台、RPG 等）以及特性摘要与描述，便于快速浏览与选型。",
+  "packs": [
+    {
+      "name": "City_Man_Pixel_Art_Sprite_Sheets",
+      "description": "【主题】都市街头 / 清版动作。【场景】现代城市街道、人行道与建筑前。【角色】3 名都市男性主角，含待机、行走、奔跑、攻击、受击、死亡等动画。【游戏主题】横版清版动作、都市犯罪与格斗向；角色驱动，含 PSD。【维度】2D。"
+    },
+    {
+      "name": "Medieval-Treasure-Hunt",
+      "description": "【主题】中世纪寻宝3D。【场景】无。【角色】包含中世纪角色，宝箱。【维度】3D。"
+    },
+    {
+      "name": "winter-bushes",
+      "description": "【主题】冬季灌木植物。【场景】冬季雪景环境装饰。【角色】20款冬季灌木3D模型。【游戏主题】冬季场景、自然环境构建。【维度】3D低多边形。"
+    },
+    {
+      "name": "farming-crops",
+      "description": "【主题】农业作物。【场景】农田种植场景。【角色】22款蔬菜水果花卉3D模型（胡萝卜、玉米、南瓜、向日葵等）。【游戏主题】农场经营、种植模拟。【维度】3D低多边形。"
+    },
+    {
+      "name": "space-colony",
+      "description": "【主题】太空殖民地。【场景】太空基地、殖民星球表面。【角色】37款太空建筑设施3D模型（反应堆、农场、住所、运输车、通道等）。【游戏主题】太空策略、殖民地建设。【维度】3D低多边形。"
+    },
+    {
+      "name": "defence-tower",
+      "description": "【主题】防御塔。【场景】塔防战场。【角色】5种防御塔（弓箭/弩炮/火炮/毒液/法师）各4级共20款+8款弹体3D模型。【游戏主题】塔防、策略游戏。【维度】3D低多边形。"
+    },
+    {
+      "name": "wild-animal",
+      "description": "【主题】野生动物。【场景】森林、自然环境。【角色】10款野生动物3D模型（熊、狼、鹿、狐狸、猫头鹰、兔子等）。【游戏主题】自然模拟、RPG森林场景。【维度】3D低多边形。"
+    },
+    {
+      "name": "battle-spaceship",
+      "description": "【主题】战斗太空飞船。【场景】太空战场。【角色】5款驱逐舰+5款轻巡洋舰3D模型。【游戏主题】太空射击、科幻策略。【维度】3D低多边形。"
+    },
+    {
+      "name": "hammer",
+      "description": "【主题】锤子/斧头武器。【场景】武器装备系统。【角色】24款锤子武器3D模型。【游戏主题】RPG武器系统、中世纪战斗。【维度】3D低多边形。"
+    },
+    {
+      "name": "elf-house",
+      "description": "【主题】精灵村落建筑。【场景】奇幻精灵城镇。【角色】22款精灵建筑及配件3D模型（酒馆、面包店、铁匠铺、喷泉、雕像等）。【游戏主题】奇幻RPG、精灵村落构建。【维度】3D低多边形。"
+    },
+    {
+      "name": "3d-car",
+      "description": "【主题】改装跑车。【场景】赛道、汽车展示。【角色】3款日产Silvia（S14/S15）改装车高精度3D模型。【游戏主题】赛车竞速、漂移游戏。【维度】3D高多边形。"
+    },
+    {
+      "name": "air-plane",
+      "description": "【主题】军用战斗机。【场景】空战、飞行模拟。【角色】2款军用飞机3D模型（F-117隐形战机、F-16C战斗机）。【游戏主题】飞行模拟、军事游戏。【维度】3D高多边形。"
+    },
+    {
+      "name": "medieval-house",
+      "description": "【主题】中世纪房屋建筑。【场景】中世纪城镇街道。【角色】20款完整房屋+41款模块化建筑部件（门、窗、墙、屋顶、楼梯等）3D模型。【游戏主题】中世纪城镇建设、模块化建筑系统。【维度】3D低多边形。"
+    },
+    {
+      "name": "roguelike-game-pixel",
+      "description": "【主题】2D精灵冒险角色素材。【场景】 无。【角色】主角与敌人。【维度】2D。"
+    },
+    {
+      "name": "Free_Gangster_Pixel_Sprites",
+      "description": "【主题】黑帮 / 犯罪动作。【场景】街头火并、巷战、都市地下势力。【角色】3 名黑帮成员，含多段攻击、奔跑、跳跃等动画。【游戏主题】犯罪动作、横版或射击、黑帮叙事向；【维度】2D。"
+    },
+    {
+      "name": "Free_Old_Cars_Pixel_Art",
+      "description": "【主题】复古赛车 / 老爷车。【场景】公路、城市巡游、展示视角。【角色】无人物，以经典老式汽车为主角体，含多角度车体。【游戏主题】复古驾驶、休闲竞速、车库收集与 UI 展示。【维度】2D。"
+    },
+    {
+      "name": "Free_Shinobi_Sprites_Pixel_Art",
+      "description": "【主题】忍者 / 和风动作。【场景】屋顶追逐、道场外、夜间潜入。【角色】3 名忍者，含投掷、攻击、死亡等动画。【游戏主题】忍者横版动作、和风潜入与平台跳跃；【维度】2D。"
+    },
+    {
+      "name": "Free_Soldier_Sprite_Sheets",
+      "description": "【主题】现代军事 / 射击与动作。【场景】战场掩体、军事基地外围。【角色】3 名士兵，含射击相关动作与受击、死亡。【游戏主题】军事射击、战争横版/俯视角动作；战场与废墟场景需另配；含 PSD。【维度】2D。"
+    },
+    {
+      "name": "Free_Vampire_Pixel_Art_Sprite_Sheets",
+      "description": "【主题】哥特恐怖 / 吸血鬼。【场景】古堡、月夜街道、阴森室内。【角色】3 名吸血鬼，含行走与攻击动画。【游戏主题】哥特恐怖、吸血鬼题材横版或轻惊悚；墓地/古堡场景需另配；含 PSD。【维度】2D。"
+    },
+    {
+      "name": "Free_Warrior_Pixel_Art_Sprite_Sheets",
+      "description": "【主题】奇幻战士 / ARPG。【场景】野外、竞技场、地城入口。【角色】3 名近战战士，含完整战斗循环动画。【游戏主题】奇幻 ARPG、战士职业、清版或轻魂小品；【维度】2D。"
+    },
+    {
+      "name": "Free_Wizard_Sprite_Sheets",
+      "description": "【主题】奇幻法师 / 施法职业。【场景】塔楼、魔法阵、地下城。【角色】3 名法师，含施法、受击、死亡等。【游戏主题】奇幻 RPG、法师职业、技能驱动战斗；【维度】2D。"
+    },
+    {
+      "name": "Free_Zombie_Sprite_Sheet",
+      "description": "【主题】丧尸 / 生存恐怖。【场景】感染区、城市废墟、阴暗街道。【角色】3 类丧尸（男女与狂野型），含扑咬与死亡。【游戏主题】丧尸生存、末日横版或恐怖氛围；【维度】2D。"
+    },
+    {
+      "name": "kenney_fish-pack_2",
+      "description": "【主题】海洋鱼类 。【角色】多种鱼类扁平精灵，非人形。【维度】2D"
+    },
+    {
+      "name": "pixel-plane-shmup",
+      "description": "【主题】街机飞机射击游戏。【角色】2D射击飞机素材 【维度】2D"
+    },
+    {
+      "name": "Minotaur_Sprite_Sheet_Pack",
+      "description": "【主题】奇幻 Boss / 迷宫守卫。【场景】米诺斯迷宫、地下竞技场。【角色】3 款牛头人重型敌人，适合 Boss 战。【游戏主题】奇幻 Boss 战、迷宫 ARPG；【维度】2D。"
+    },
+    {
+      "name": "Ninja_Pack",
+      "description": "【主题】忍者潜入与战斗。【场景】日本村落、竹林、屋檐跑酷。【角色】忍者主角与敌对忍者等。【游戏主题】忍者题材平台/动作、和风跑酷；含和风地形、场景与武器道具 tile。【维度】2D。"
+    },
+    {
+      "name": "Octopus_Jellyfish_Shark_Turtle_Sprite_Art",
+      "description": "【主题】海洋生态 / 水下休闲。【场景】珊瑚礁、开阔海域。【角色】章鱼、水母、鲨鱼、海龟四类生物动画，非人形。【游戏主题】水下休闲、海洋科普、水族箱装饰向小游戏；【维度】2D。"
+    },
+    {
+      "name": "Urban_Zombie_Sprite_Sheet",
+      "description": "【主题】都市丧尸爆发。【场景】现代街道、人行道与车辆旁。【角色】都市着装丧尸，含行走与攻击。【游戏主题】现代都市丧尸、恐怖横版或射击；【维度】2D。"
+    },
+    {
+      "name": "PixelAdventure_1_Free",
+      "description": "【主题】2D跳一跳角色包【场景】纯色背景底图，可作为关卡底色/占位；配套常用交互道具。【角色】4 名风格一致的平台角色，含待机、奔跑、跳跃/下落、二段跳、蹬墙跳、受击等动画条（文件名已带 frames 信息）。【游戏主题】横版平台跳跃、动作闯关、收集与检查点机制；【维度】仅2D横版跳跃游戏。"
+    },
+    {
+      "name": "golden-slots",
+      "description": "【主题】Golden Slots 博彩娱乐。【场景】游戏界面与场景素材。【角色】按钮图标。【游戏主题】老虎机类游戏；素材丰富；含UI系统。【维度】2D。"
+    },
+    {
+      "name": "pong-football",
+      "description": "【主题】Pong Football。【场景】游戏界面与场景素材。【角色】游戏元素。【游戏主题】体育竞技类游戏。【维度】2D。"
+    },
+    {
+      "name": "underwater-world",
+      "description": "【主题】Underwater World。【场景】游戏界面与场景素材。【角色】游戏元素。【游戏主题】休闲类游戏。【维度】2D。"
+    },
+    {
+      "name": "words",
+      "description": "【主题】Words 文字益智。【场景】游戏界面与场景素材。【角色】按钮图标。【游戏主题】益智解谜类游戏；含UI系统。【维度】2D。"
+    },
+    {
+      "name": "birdy-bird",
+      "description": "【主题】Birdy Bird。【场景】游戏界面与场景素材。【角色】游戏元素。【游戏主题】休闲类游戏；素材丰富。【维度】2D。"
+    },
+    {
+      "name": "hidden-word",
+      "description": "【主题】Hidden Word 文字益智。【场景】游戏背景、游戏关卡元素。【角色】游戏元素。【游戏主题】益智解谜类游戏。【维度】2D。"
+    },
+    {
+      "name": "cars-racing",
+      "description": "【主题】Cars Racing。【场景】游戏界面与场景素材。【角色】游戏元素。【游戏主题】竞速类游戏。【维度】2D。"
+    },
+    {
+      "name": "tds-modern-pixel",
+      "description": "【主题】TDS Modern Pixel 现代塔防。【场景】像素风格地图与UI。【角色】塔防素材。【游戏主题】塔防射击（TDS）类游戏；像素风格。【维度】2D。"
+    },
+    {
+      "name": "space-adventures",
+      "description": "【主题】Space Adventures 冒险闯关。【场景】游戏界面与场景素材。【角色】按钮图标。【游戏主题】平台跳跃、科幻类游戏；完整套件。【维度】2D。"
+    },
+    {
+      "name": "letters-chef",
+      "description": "【主题】Letters Chef。【场景】游戏背景。【角色】按钮图标。【游戏主题】休闲类游戏；含UI系统。【维度】2D。"
+    },
+    {
+      "name": "game-match-duo",
+      "description": "【主题】Game Match Duo 配对游戏。【场景】完整UI界面、游戏关卡元素。【角色】无人物角色，UI按钮图标。【游戏主题】配对记忆游戏（非三消）；完整UI套件。【维度】2D。"
+    },
+    {
+      "name": "poker",
+      "description": "【主题】Poker。【场景】游戏背景、完整UI界面。【角色】游戏角色、完整扑克牌组、筹码、按钮图标。【游戏主题】纸牌博弈类游戏；素材丰富；含UI系统。【维度】2D。"
+    },
+    {
+      "name": "guess-the-flags-color",
+      "description": "【主题】Guess The Flags Color。【场景】游戏背景、游戏关卡元素。【角色】按钮图标。【游戏主题】益智解谜类游戏。【维度】2D。"
+    },
+    {
+      "name": "tower-defense-neighborhood-2d",
+      "description": "【主题】Tower Defense Neighborhood 2D 塔防策略。【场景】游戏界面与场景素材。【角色】游戏元素。【游戏主题】塔防策略类游戏。【维度】2D。"
+    },
+    {
+      "name": "onet",
+      "description": "【主题】Onet 连连看。【场景】游戏界面与场景素材。【角色】各类连连看图标元素。【游戏主题】连连看配对消除游戏；完整UI系统。【维度】2D。"
+    },
+    {
+      "name": "jump-vertical",
+      "description": "【主题】Jump Vertical。【场景】游戏背景、完整UI界面。【角色】游戏元素。【游戏主题】平台跳跃类游戏；完整套件；含UI系统。【维度】2D。"
+    },
+    {
+      "name": "light-adventure-platformer",
+      "description": "【主题】Light Adventure Platformer 冒险闯关。【场景】游戏背景、完整UI界面。【角色】游戏角色。【游戏主题】平台跳跃类游戏；含UI系统。【维度】2D。"
+    },
+    {
+      "name": "battle-of-heroes",
+      "description": "【主题】Battle Of Heroes。【场景】游戏界面与场景素材。【角色】按钮图标。【游戏主题】动作战斗、角色扮演类游戏；素材丰富。【维度】2D。"
+    },
+    {
+      "name": "4-pics-1-word",
+      "description": "【主题】4 Pics 1 Word 文字益智。【场景】游戏背景、游戏关卡元素。【角色】按钮图标。【游戏主题】益智解谜类游戏。【维度】2D。"
+    },
+    {
+      "name": "words-puzzle",
+      "description": "【主题】Words Puzzle 文字益智。【场景】游戏背景、完整UI界面。【角色】按钮图标。【游戏主题】益智解谜类游戏；素材丰富；含UI系统。【维度】2D。"
+    },
+    {
+      "name": "sports-trivia",
+      "description": "【主题】Sports Trivia 文字益智。【场景】游戏界面与场景素材。【角色】游戏元素。【游戏主题】益智解谜、体育竞技类游戏；素材丰富。【维度】2D。"
+    },
+    {
+      "name": "jet-pack",
+      "description": "【主题】Jet Pack。【场景】游戏背景、完整UI界面。【角色】游戏角色。【游戏主题】科幻类游戏；含UI系统。【维度】2D。"
+    },
+    {
+      "name": "cooking-pizza",
+      "description": "【主题】Cooking Pizza。【场景】游戏界面与场景素材。【角色】游戏元素。【游戏主题】休闲类游戏；素材丰富。【维度】2D。"
+    },
+    {
+      "name": "candy-match-3",
+      "description": "【主题】Candy Match 3 三消游戏。【场景】游戏背景。【角色】按钮图标。【游戏主题】三消匹配类游戏；含UI系统。【维度】2D。"
+    },
+    {
+      "name": "rude-races",
+      "description": "【主题】Rude Races。【场景】完整UI界面。【角色】游戏角色。【游戏主题】竞速类游戏；含UI系统。【维度】2D。"
+    },
+    {
+      "name": "unno",
+      "description": "【主题】Unno。【场景】游戏界面与场景素材。【角色】按钮图标。【游戏主题】休闲类游戏；含UI系统。【维度】2D。"
+    },
+    {
+      "name": "castle-scapes",
+      "description": "【主题】Castle Scapes。【场景】游戏背景、完整UI界面、游戏关卡元素。【角色】游戏元素。【游戏主题】休闲类游戏。【维度】2D。"
+    },
+    {
+      "name": "blackjack",
+      "description": "【主题】Blackjack。【场景】游戏背景、完整UI界面。【角色】游戏角色、完整扑克牌组、筹码、按钮图标。【游戏主题】纸牌博弈类游戏；素材丰富；含UI系统。【维度】2D。"
+    },
+    {
+      "name": "iconmania",
+      "description": "【主题】Iconmania。【场景】游戏界面与场景素材。【角色】游戏元素。【游戏主题】休闲类游戏。【维度】2D。"
+    },
+    {
+      "name": "emoji-words",
+      "description": "【主题】Emoji Words 文字益智。【场景】游戏背景、完整UI界面、游戏关卡元素。【角色】游戏元素。【游戏主题】益智解谜、休闲类游戏。【维度】2D。"
+    },
+    {
+      "name": "dominoes-for-kids",
+      "description": "【主题】Dominoes For Kids。【场景】游戏背景、完整UI界面、游戏关卡元素。【角色】按钮图标。【游戏主题】休闲类游戏；含UI系统。【维度】2D。"
+    },
+    {
+      "name": "halloween-match-3",
+      "description": "【主题】Halloween Match 3 万圣节三消。【场景】万圣节主题背景、完整UI界面。【角色】万圣节主题角色、按钮图标。【游戏主题】万圣节主题三消匹配游戏；含UI系统。【维度】2D。"
+    },
+    {
+      "name": "cartoon-copter",
+      "description": "【主题】Cartoon Copter。【场景】游戏界面与场景素材。【角色】游戏元素。【游戏主题】竞速、街机类游戏。【维度】2D。"
+    },
+    {
+      "name": "bubble-shooter",
+      "description": "【主题】Bubble Shooter。【场景】游戏背景。【角色】按钮图标。【游戏主题】射击类游戏；含UI系统。【维度】2D。"
+    },
+    {
+      "name": "scrabble-animals",
+      "description": "【主题】Scrabble Animals。【场景】游戏背景、完整UI界面、游戏关卡元素。【角色】按钮图标。【游戏主题】益智解谜类游戏；素材丰富；含UI系统。【维度】2D。"
+    },
+    {
+      "name": "free-sci-fi-platformer-1-bit",
+      "description": "【主题】Free Sci Fi Platformer 1 Bit 冒险闯关。【场景】游戏界面与场景素材。【角色】游戏元素。【游戏主题】平台跳跃、科幻类游戏。【维度】2D。"
+    },
+    {
+      "name": "cooking-match-3",
+      "description": "【主题】Cooking Match 3 三消游戏。【场景】游戏界面与场景素材。【角色】按钮图标。【游戏主题】三消匹配、休闲类游戏；含UI系统。【维度】2D。"
+    },
+    {
+      "name": "leap-and-jump",
+      "description": "【主题】Leap And Jump。【场景】游戏界面与场景素材。【角色】游戏元素。【游戏主题】平台跳跃类游戏。【维度】2D。"
+    },
+    {
+      "name": "forest-match-3",
+      "description": "【主题】Forest Match 3 三消游戏。【场景】游戏背景、完整UI界面、游戏关卡元素。【角色】按钮图标。【游戏主题】三消匹配类游戏；素材丰富；含UI系统。【维度】2D。"
+    },
+    {
+      "name": "fantasy-platformer",
+      "description": "【主题】Fantasy Platformer 冒险闯关。【场景】游戏界面与场景素材。【角色】游戏元素。【游戏主题】平台跳跃类游戏。【维度】2D。"
+    },
+    {
+      "name": "animals-match-3",
+      "description": "【主题】Animals Match 3 三消游戏。【场景】游戏背景。【角色】按钮图标。【游戏主题】三消匹配类游戏；含UI系统。【维度】2D。"
+    },
+    {
+      "name": "base-defense",
+      "description": "【主题】Base Defense。【场景】游戏背景、完整UI界面。【角色】游戏元素。【游戏主题】塔防策略类游戏；含UI系统。【维度】2D。"
+    },
+    {
+      "name": "candies-crush-match-3",
+      "description": "【主题】Candies Crush Match 3 三消游戏。【场景】游戏界面与场景素材。【角色】按钮图标。【游戏主题】三消匹配类游戏；完整套件；含UI系统。【维度】2D。"
+    },
+    {
+      "name": "pick-and-match",
+      "description": "【主题】Pick And Match 配对游戏。【场景】游戏界面与场景素材。【角色】动物角色图标。【游戏主题】选择配对益智游戏（非三消）。【维度】2D。"
+    },
+    {
+      "name": "king-solitaire-gui",
+      "description": "【主题】King Solitaire Gui。【场景】游戏背景。【角色】按钮图标。【游戏主题】纸牌博弈类游戏；含UI系统。【维度】2D。"
+    },
+    {
+      "name": "balls-sort-puzzle",
+      "description": "【主题】Balls Sort Puzzle。【场景】完整UI界面、游戏关卡元素。【角色】按钮图标。【游戏主题】益智解谜类游戏；含UI系统。【维度】2D。"
+    },
+    {
+      "name": "raccon-rescue-bubble-shooter",
+      "description": "【主题】Raccon Rescue Bubble Shooter。【场景】游戏界面与场景素材。【角色】按钮图标。【游戏主题】射击类游戏；含UI系统。【维度】2D。"
+    },
+    {
+      "name": "gladiators",
+      "description": "【主题】Gladiators。【场景】游戏背景、完整UI界面。【角色】按钮图标。【游戏主题】角色扮演类游戏；素材丰富；含UI系统。【维度】2D。"
+    },
+    {
+      "name": "asteroids-crusher",
+      "description": "【主题】Asteroids Crusher 小行星粉碎。【场景】太空背景、游戏UI界面。【角色】飞船、小行星、武器道具。【游戏主题】太空射击类游戏；素材丰富；含UI系统。【维度】2D。"
+    },
+    {
+      "name": "emoji-quiz",
+      "description": "【主题】Emoji Quiz 文字益智。【场景】游戏背景、游戏关卡元素。【角色】游戏元素。【游戏主题】益智解谜、休闲类游戏。【维度】2D。"
+    },
+    {
+      "name": "2048",
+      "description": "【主题】2048 数字合成益智。【场景】主界面、对局、关卡选择、失败/胜利、排行榜、资料与通用按钮。【角色】卡通头像立绘。【游戏主题】单机数字益智；完整 UI 单图 PNG。【维度】2D。"
+    },
+    {
+      "name": "chess-and-checkers",
+      "description": "【主题】国际象棋/跳棋界面套件。【场景】木纹背景、胜负界面、对局、人机选择、注册与设置。【角色】棋子与装饰 UI。【游戏主题】棋类对战；金色木质 UI。【维度】2D。"
+    },
+    {
+      "name": "fortune-wheels",
+      "description": "【主题】幸运转盘/赌场休闲。【场景】大厅、菜单、对局转盘、好友、暂停、注册、设置、商店、胜负弹窗与图标。【角色】荷官立绘。【游戏主题】转盘抽奖类；多屏 UI。【维度】2D。"
+    },
+    {
+      "name": "free-retro-tiny-farm",
+      "description": "【主题】复古像素微型农场/冒险。【场景】角色四向动画、家畜、多类敌人、GUI 与特效、地图瓦片。【角色】主角与敌人精灵条。【游戏主题】俯视角或类 RPG 采集战斗。【维度】2D 像素。"
+    },
+    {
+      "name": "free-roguelike-shoot-em-up",
+      "description": "【主题】肉鸽射击 UI 套件。【场景】界面瓦片、按钮、图标集、血条、滚动条、光标与 Logo 等。【游戏主题】STG/肉鸽界面搭建；紫色调像素 GUI。【维度】2D。"
+    },
+    {
+      "name": "guess-the-character",
+      "description": "【主题】猜角色/名人剪影益智。【场景】主菜单、商店、转盘、胜利与超时等界面控件。【角色】多类名人风格立绘与字母块。【游戏主题】猜词/猜人；含商店与转盘。【维度】2D。"
+    },
+    {
+      "name": "plane-shooter",
+      "description": "【主题】飞机射击闯关。【场景】多套卷轴背景、云层；完整机场/商店/关卡地图/胜负等 UI。【角色】多配色战机、大量敌方飞行单位、子弹与爆炸。【游戏主题】竖版或横版飞行射击。【维度】2D。"
+    },
+    {
+      "name": "roulette",
+      "description": "【主题】轮盘赌完整 UI。【场景】筹码、荷官、好友、对局桌面、大厅、菜单、暂停、赔率滑条、注册、设置、商店、胜负与桌布变体。【游戏主题】在线赌场风格轮盘。【维度】2D。"
+    },
+    {
+      "name": "runner",
+      "description": "【主题】无尽跑酷主角套件。【场景】安卓风格机器人大量逐帧动画（跑、跳、受伤、死亡）与身体部件。【游戏主题】跑酷类主角资源。【维度】2D。"
+    },
+    {
+      "name": "slot-machine",
+      "description": "【主题】老虎机完整游戏 UI。【场景】滚轴符号、荷官、好友/大厅/菜单/暂停/注册/设置/商店/胜负、对局界面与 App 图标。【游戏主题】Casino 老虎机。【维度】2D。"
+    },
+    {
+      "name": "monster-hunting",
+      "description": "【主题】俯视角主角冒险。【场景】多组怪物与主角四向帧、碰撞光效、道具与 HUD 按钮。【游戏主题】Top-down 休闲闯关。【维度】2D 像素。"
+    },
+    {
+      "name": "trivia-crack",
+      "description": "【主题】Trivia Crack 类百科问答。【场景】主界面、转盘选题、答题、胜负、战绩、挑战、商店、资料、聊天与排行榜等全屏流程 UI。【游戏主题】多人问答对战。【维度】2D。"
+    },
+    {
+      "name": "weapon-strike",
+      "description": "【主题】飞刀/武器投掷休闲。【场景】靶子、番茄、排行榜与设置等 UI、多柄武器图标。【游戏主题】见缝插针式投掷。【维度】2D。"
+    },
+    {
+      "name": "words-twister",
+      "description": "【主题】单词龙卷风/拼字挑战。【场景】主界面、分类转盘、挑战、每日奖励、商店、暂停、资料与头像徽章等。【游戏主题】文字益智社交向。【维度】2D。"
+    }
+  ],
+  "selection_guide": {
+    "action": {
+      "primary": [
+        "City_Man_Pixel_Art_Sprite_Sheets",
+        "Free_Gangster_Pixel_Sprites",
+        "Free_Shinobi_Sprites_Pixel_Art",
+        "Free_Soldier_Sprite_Sheets",
+        "Free_Vampire_Pixel_Art_Sprite_Sheets",
+        "Free_Warrior_Pixel_Art_Sprite_Sheets",
+        "Free_Wizard_Sprite_Sheets",
+        "Free_Zombie_Sprite_Sheet",
+        "Minotaur_Sprite_Sheet_Pack",
+        "Ninja_Pack",
+        "Urban_Zombie_Sprite_Sheet",
+        "PixelAdventure_1_Free",
+        "battle-of-heroes"
+      ]
+    },
+    "platformer": {
+      "primary": [
+        "City_Man_Pixel_Art_Sprite_Sheets",
+        "Free_Shinobi_Sprites_Pixel_Art",
+        "Free_Vampire_Pixel_Art_Sprite_Sheets",
+        "Ninja_Pack",
+        "PixelAdventure_1_Free",
+        "space-adventures",
+        "jump-vertical",
+        "light-adventure-platformer",
+        "free-sci-fi-platformer-1-bit",
+        "leap-and-jump",
+        "fantasy-platformer",
+        "runner"
+      ]
+    },
+    "beat-em-up": {
+      "primary": [
+        "City_Man_Pixel_Art_Sprite_Sheets"
+      ]
+    },
+    "roguelike": {
+      "primary": [
+        "roguelike-game-pixel",
+        "free-roguelike-shoot-em-up"
+      ]
+    },
+    "dungeon": {
+      "primary": [
+        "roguelike-game-pixel"
+      ]
+    },
+    "rpg": {
+      "primary": [
+        "roguelike-game-pixel",
+        "Free_Warrior_Pixel_Art_Sprite_Sheets",
+        "Free_Wizard_Sprite_Sheets",
+        "Minotaur_Sprite_Sheet_Pack",
+        "battle-of-heroes",
+        "gladiators",
+        "free-retro-tiny-farm",
+        "Medieval-Treasure-Hunt",
+        "elf-house",
+        "wild-animal",
+        "hammer",
+        "medieval-house"
+      ]
+    },
+    "crime": {
+      "primary": [
+        "Free_Gangster_Pixel_Sprites"
+      ]
+    },
+    "shooter": {
+      "primary": [
+        "Free_Gangster_Pixel_Sprites",
+        "Free_Soldier_Sprite_Sheets",
+        "pixel-plane-shmup",
+        "bubble-shooter",
+        "raccon-rescue-bubble-shooter",
+        "plane-shooter",
+        "battle-spaceship"
+      ]
+    },
+    "racing": {
+      "primary": [
+        "Free_Old_Cars_Pixel_Art",
+        "cars-racing",
+        "rude-races",
+        "cartoon-copter",
+        "3d-car"
+      ]
+    },
+    "driving": {
+      "primary": [
+        "Free_Old_Cars_Pixel_Art",
+        "3d-car"
+      ]
+    },
+    "casual": {
+      "primary": [
+        "Free_Old_Cars_Pixel_Art",
+        "kenney_fish-pack_2",
+        "Octopus_Jellyfish_Shark_Turtle_Sprite_Art",
+        "underwater-world",
+        "birdy-bird",
+        "letters-chef",
+        "onet",
+        "cooking-pizza",
+        "unno",
+        "castle-scapes",
+        "iconmania",
+        "emoji-words",
+        "dominoes-for-kids",
+        "cooking-match-3",
+        "emoji-quiz",
+        "2048",
+        "fortune-wheels",
+        "roulette",
+        "slot-machine",
+        "guess-the-character",
+        "runner",
+        "trivia-crack",
+        "words-twister",
+        "weapon-strike",
+        "chess-and-checkers",
+        "free-retro-tiny-farm",
+        "monster-hunting"
+      ]
+    },
+    "ninja": {
+      "primary": [
+        "Free_Shinobi_Sprites_Pixel_Art",
+        "Ninja_Pack"
+      ]
+    },
+    "military": {
+      "primary": [
+        "Free_Soldier_Sprite_Sheets",
+        "air-plane",
+        "battle-spaceship"
+      ]
+    },
+    "horror": {
+      "primary": [
+        "Free_Vampire_Pixel_Art_Sprite_Sheets",
+        "Free_Zombie_Sprite_Sheet",
+        "Urban_Zombie_Sprite_Sheet"
+      ]
+    },
+    "fantasy": {
+      "primary": [
+        "Free_Warrior_Pixel_Art_Sprite_Sheets",
+        "Free_Wizard_Sprite_Sheets",
+        "Minotaur_Sprite_Sheet_Pack",
+        "Medieval-Treasure-Hunt",
+        "elf-house",
+        "medieval-house",
+        "hammer"
+      ]
+    },
+    "survival": {
+      "primary": [
+        "Free_Zombie_Sprite_Sheet",
+        "Urban_Zombie_Sprite_Sheet"
+      ]
+    },
+    "simulation": {
+      "primary": [
+        "kenney_fish-pack_2",
+        "farming-crops",
+        "space-colony"
+      ]
+    },
+    "underwater": {
+      "primary": [
+        "kenney_fish-pack_2",
+        "Octopus_Jellyfish_Shark_Turtle_Sprite_Art"
+      ]
+    },
+    "shmup": {
+      "primary": [
+        "pixel-plane-shmup",
+        "plane-shooter",
+        "free-roguelike-shoot-em-up"
+      ]
+    },
+    "arcade": {
+      "primary": [
+        "pixel-plane-shmup",
+        "cartoon-copter",
+        "asteroids-crusher",
+        "plane-shooter",
+        "weapon-strike",
+        "runner",
+        "free-roguelike-shoot-em-up"
+      ]
+    },
+    "adventure": {
+      "primary": [
+        "Octopus_Jellyfish_Shark_Turtle_Sprite_Art",
+        "monster-hunting"
+      ]
+    },
+    "slots": {
+      "primary": [
+        "golden-slots",
+        "fortune-wheels",
+        "roulette",
+        "slot-machine"
+      ]
+    },
+    "sports": {
+      "primary": [
+        "pong-football",
+        "sports-trivia"
+      ]
+    },
+    "puzzle": {
+      "primary": [
+        "words",
+        "hidden-word",
+        "guess-the-flags-color",
+        "4-pics-1-word",
+        "words-puzzle",
+        "sports-trivia",
+        "emoji-words",
+        "scrabble-animals",
+        "balls-sort-puzzle",
+        "emoji-quiz",
+        "2048",
+        "trivia-crack",
+        "guess-the-character",
+        "words-twister"
+      ]
+    },
+    "tower-defense": {
+      "primary": [
+        "tds-modern-pixel",
+        "tower-defense-neighborhood-2d",
+        "base-defense",
+        "defence-tower"
+      ]
+    },
+    "sci-fi": {
+      "primary": [
+        "space-adventures",
+        "jet-pack",
+        "free-sci-fi-platformer-1-bit",
+        "space-colony",
+        "battle-spaceship"
+      ]
+    },
+    "match-3": {
+      "primary": [
+        "game-match-duo",
+        "candy-match-3",
+        "halloween-match-3",
+        "cooking-match-3",
+        "forest-match-3",
+        "animals-match-3",
+        "candies-crush-match-3",
+        "pick-and-match",
+        "asteroids-crusher"
+      ]
+    },
+    "card": {
+      "primary": [
+        "poker",
+        "blackjack",
+        "king-solitaire-gui",
+        "chess-and-checkers"
+      ]
+    },
+    "strategy": {
+      "primary": [
+        "chess-and-checkers",
+        "defence-tower",
+        "space-colony"
+      ]
+    },
+    "3d": {
+      "primary": [
+        "Medieval-Treasure-Hunt",
+        "winter-bushes",
+        "farming-crops",
+        "space-colony",
+        "defence-tower",
+        "wild-animal",
+        "battle-spaceship",
+        "hammer",
+        "elf-house",
+        "3d-car",
+        "air-plane",
+        "medieval-house"
+      ]
+    },
+    "nature": {
+      "primary": [
+        "winter-bushes",
+        "farming-crops",
+        "wild-animal"
+      ]
+    },
+    "medieval": {
+      "primary": [
+        "Medieval-Treasure-Hunt",
+        "medieval-house",
+        "elf-house",
+        "hammer",
+        "defence-tower"
+      ]
+    },
+    "space": {
+      "primary": [
+        "space-colony",
+        "battle-spaceship",
+        "space-adventures",
+        "asteroids-crusher"
+      ]
+    },
+    "building": {
+      "primary": [
+        "medieval-house",
+        "elf-house",
+        "space-colony"
+      ]
+    }
+  }
+}

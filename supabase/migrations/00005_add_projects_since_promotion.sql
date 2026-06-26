@@ -1,0 +1,1 @@
+ALTER TABLE characters ADD COLUMN projects_since_promotion INTEGER DEFAULT 0;
